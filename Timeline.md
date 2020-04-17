@@ -1,6 +1,6 @@
 |Week number|Task|Description|
 |---|---|---|
-|17||Planning and setup|
+|17|Planning and setup||
 |18|Replicate article|   |
 |19|   |   |
 |20|Model training   |   |
