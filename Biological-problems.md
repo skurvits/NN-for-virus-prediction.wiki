@@ -12,5 +12,6 @@ The majority of viruses in the ViralMiner dataset are DNA viruses. Viruses can b
 Our dataset had 9 dsDNA Virus families, 6 ssDNA families and 1 ssRNA virus family. Would it be possible to classify viruses further by the Baltimore classification?
 
 ## Idea 2: Transposons detection
-https://peerj.com/articles/8311.pdf 
+* https://peerj.com/articles/8311.pdf 
+* http://urgi.versailles.inra.fr/repetdb/begin.do
 ***
