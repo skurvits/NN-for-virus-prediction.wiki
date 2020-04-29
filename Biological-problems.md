@@ -14,6 +14,7 @@ Our dataset had 9 dsDNA Virus families, 6 ssDNA families and 1 ssRNA virus famil
 ## Idea 2: Transposons detection
 * https://peerj.com/articles/8311.pdf 
 * http://urgi.versailles.inra.fr/repetdb/begin.do
+* Potential database: https://botserv2.uzh.ch/kelldata/trep-db/downloadFiles.html 
 
 
 
