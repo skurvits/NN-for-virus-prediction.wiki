@@ -14,4 +14,14 @@ Our dataset had 9 dsDNA Virus families, 6 ssDNA families and 1 ssRNA virus famil
 ## Idea 2: Transposons detection
 * https://peerj.com/articles/8311.pdf 
 * http://urgi.versailles.inra.fr/repetdb/begin.do
+
+
+
+## Idea 3: Data generation classes
+* Random such that each nucleotide has 1/4 of probability to be next.
+* Generate sequence by using 3-letter codons matching for protein synthesis.
+* Generate sequence with lots of repetition.
+* Generate sequence with lots of palindromic elements.
+* 
+
 ***
