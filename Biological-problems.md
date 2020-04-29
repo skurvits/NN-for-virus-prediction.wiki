@@ -24,5 +24,6 @@ Our dataset had 9 dsDNA Virus families, 6 ssDNA families and 1 ssRNA virus famil
 * Generate sequence with lots of repetition.
 * Generate sequence with lots of palindromic elements.
 * https://www.niehs.nih.gov/research/resources/software/biostatistics/art/index.cfm
+* Real data collected from: https://www.ncbi.nlm.nih.gov/genome/doc/ftpfaq/#downloadservice 
 
 ***
