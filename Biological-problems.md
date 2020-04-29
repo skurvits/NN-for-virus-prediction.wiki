@@ -22,6 +22,6 @@ Our dataset had 9 dsDNA Virus families, 6 ssDNA families and 1 ssRNA virus famil
 * Generate sequence by using 3-letter codons matching for protein synthesis.
 * Generate sequence with lots of repetition.
 * Generate sequence with lots of palindromic elements.
-* 
+* https://www.niehs.nih.gov/research/resources/software/biostatistics/art/index.cfm
 
 ***
